@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0189-rotate-array) |
 | [0274-h-index](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0274-h-index) |
+| [0380-insert-delete-getrandom-o1](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
 ## Two Pointers
 |  |
 | ------- |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0169-majority-element) |
+| [0380-insert-delete-getrandom-o1](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -46,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -63,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0274-h-index) |
+## Design
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->

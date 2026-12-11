@@ -9,23 +9,14 @@ class Solution {
                 sb.append(ch);
             }
             else {
-                if (sb.length() > 0) {
-                    sb.reverse();
-                    if (ans.length() > 0) {
-                        ans += " ";
-                    }
-                    ans += sb;
-                    sb = new StringBuilder();
-                }
-            }
-        }
-        if (sb.length() > 0) {
-            sb.reverse();
-            if (ans.length() > 0) {
+                sb.reverse();
+                ans += sb;
                 ans += " ";
+                sb = new StringBuilder();
             }
-            ans += sb;
         }
+        sb.reverse();
+        ans += sb;
         return ans;
     }
 }

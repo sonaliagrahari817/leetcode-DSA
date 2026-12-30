@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0274-h-index](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0274-h-index) |
+| [0289-game-of-life](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0289-game-of-life) |
 | [0380-insert-delete-getrandom-o1](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
 ## Two Pointers
 |  |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0068-text-justification](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0068-text-justification) |
+| [0289-game-of-life](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0289-game-of-life) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -185,4 +187,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0073-set-matrix-zeroes) |
+| [0289-game-of-life](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0289-game-of-life) |
 <!---LeetCode Topics End-->

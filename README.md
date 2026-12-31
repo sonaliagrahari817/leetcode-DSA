@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0202-happy-number) |
 | [0392-is-subsequence](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0076-minimum-window-substring) |
 | [0169-majority-element](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0290-word-pattern) |
 | [0380-insert-delete-getrandom-o1](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0202-happy-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0380-insert-delete-getrandom-o1) |
 ## Dynamic Programming
 |  |
@@ -195,4 +198,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0073-set-matrix-zeroes) |
 | [0289-game-of-life](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0289-game-of-life) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/sonaliagrahari817/leetcode-DSA/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
